@@ -1,0 +1,7 @@
+{
+  "baseUrl": "https://your-domain.atlassian.net",
+  "email": "you@company.com",
+  "apiToken": "jira_api_token",
+  "projectKey": "PROJ",
+  "mode": "plain"
+}

@@ -1,0 +1,13 @@
+{
+  "baseUrl": "https://example.com",
+  "scenarioPath": "scenario.txt",
+  "provider": "anthropic",
+  "model": "claude-3-5-haiku-latest",
+  "temperature": 0.1,
+  "maxTokens": 1200,
+  "maxSteps": 5,
+  "maxCycles": 25,
+  "htmlMaxChars": 120000,
+  "headless": true,
+  "debug": true
+}

@@ -1,0 +1,1 @@
+Open the home page, navigate to login, sign in with valid credentials, and verify the dashboard is visible.

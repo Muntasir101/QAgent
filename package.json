@@ -1,0 +1,30 @@
+{
+  "name": "qagent",
+  "version": "0.1.0",
+  "private": true,
+  "author": "Muntasir Abdullah Mizan",
+  "description": "QAgent — AI-driven browser planning CLI using Playwright and Anthropic",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start:plan": "tsx src/cli/runScenario.ts",
+    "jira:sync": "tsx src/cli/syncJira.ts",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "test": "node --import tsx --test tests/**/*.test.ts",
+    "playwright:install": "playwright install chromium"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.37.0",
+    "dotenv": "^16.4.7",
+    "playwright": "^1.52.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.2"
+  }
+}
